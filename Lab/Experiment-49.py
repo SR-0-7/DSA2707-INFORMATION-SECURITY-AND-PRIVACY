@@ -1,3 +1,5 @@
+# Experiment 49: Implement a Zero Trust Access Decision
+
 ROLE_ACCESS = {"finance": {"payroll"}, "engineer": {"source_code", "wiki"}, "all": {"wiki"}}
 SENSITIVITY = {"wiki": "low", "source_code": "medium", "payroll": "high"}
 

@@ -1,3 +1,5 @@
+# Experiment 9: Build a Basic File Integrity Checker
+
 import hashlib, os, tempfile
 
 def sha256_file(path):

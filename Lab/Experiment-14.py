@@ -1,3 +1,5 @@
+# Experiment 14: Verify Message Integrity with HMAC
+
 import hmac, hashlib
 
 def make_tag(key, msg):

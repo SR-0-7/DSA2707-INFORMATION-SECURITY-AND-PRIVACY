@@ -1,3 +1,5 @@
+# Experiment 32: Audit Basic Web Security Headers
+
 REQUIRED = {
     "Strict-Transport-Security": "forces HTTPS connections",
     "Content-Security-Policy":   "limits sources of scripts (XSS defence)",

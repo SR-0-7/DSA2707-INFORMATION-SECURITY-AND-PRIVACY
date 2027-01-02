@@ -1,3 +1,5 @@
+# Experiment 29: Model a Vulnerability Severity Matrix
+
 LEVELS = ["Low", "Medium", "High"]
 matrix = {
     ("Low", "Low"): "Low",       ("Low", "Medium"): "Low",       ("Low", "High"): "Medium",

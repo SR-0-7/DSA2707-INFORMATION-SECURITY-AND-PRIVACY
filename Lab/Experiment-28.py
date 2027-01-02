@@ -1,3 +1,5 @@
+# Experiment 28: Prevent SQL Injection with Parameterized Queries
+
 import sqlite3
 
 con = sqlite3.connect(":memory:")

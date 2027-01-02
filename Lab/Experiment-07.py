@@ -1,3 +1,5 @@
+# Experiment 7: Model a Denial-of-Service Availability Event
+
 import random
 
 CAPACITY = 100

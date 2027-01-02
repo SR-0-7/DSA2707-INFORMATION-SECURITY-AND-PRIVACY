@@ -1,3 +1,5 @@
+# Experiment 46: Verify Blockchain Chain Integrity
+
 import hashlib
 
 DIFFICULTY = 2

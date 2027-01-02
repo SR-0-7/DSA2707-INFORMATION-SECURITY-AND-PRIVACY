@@ -1,3 +1,5 @@
+# Experiment 2: Identify Threats, Vulnerabilities, and Assets
+
 inventory = {
     "Customer database": ("High",   "SQL injection",     "Unvalidated user input"),
     "Web server":        ("High",   "DDoS attack",       "No rate limiting"),

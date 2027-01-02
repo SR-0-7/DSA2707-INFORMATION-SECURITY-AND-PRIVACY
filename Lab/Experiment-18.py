@@ -1,3 +1,5 @@
+# Experiment 18: Validate Password Strength
+
 import math, string
 
 COMMON = {"password", "123456", "qwerty", "admin", "letmein", "welcome1"}

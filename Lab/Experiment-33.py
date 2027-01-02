@@ -1,3 +1,5 @@
+# Experiment 33: Anonymize Personal Identifiers
+
 import hmac, hashlib
 
 SECRET = b"org-secret-key"

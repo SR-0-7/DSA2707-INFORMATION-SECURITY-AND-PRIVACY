@@ -1,3 +1,5 @@
+# Experiment 37: Implement a k-Anonymity Grouping Check
+
 from collections import Counter
 
 rows = [(23, "600001", "Flu"), (27, "600002", "Asthma"), (29, "600003", "Flu"),

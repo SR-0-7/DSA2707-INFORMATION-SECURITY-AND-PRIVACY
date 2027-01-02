@@ -1,3 +1,5 @@
+# Experiment 39: Demonstrate Privacy-Preserving Aggregation
+
 from collections import defaultdict
 
 records = [("Sales", s) for s in (42000, 45000, 47000, 51000, 39000, 44000)] + \

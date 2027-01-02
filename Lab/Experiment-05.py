@@ -1,3 +1,5 @@
+# Experiment 5: Detect Suspicious File Extensions
+
 DANGEROUS = {".exe", ".bat", ".scr", ".js", ".vbs", ".ps1", ".jar", ".com"}
 DOCUMENT = {".pdf", ".doc", ".docx", ".jpg", ".txt", ".xlsx"}
 

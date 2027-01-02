@@ -1,3 +1,5 @@
+# Experiment 13: Generate a SHA-256 Hash
+
 import hashlib
 
 def sha256_hex(text):

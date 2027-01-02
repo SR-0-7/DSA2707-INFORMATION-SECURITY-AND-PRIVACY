@@ -1,3 +1,5 @@
+# Experiment 42: Create a Consent and Purpose Checker
+
 from datetime import date
 
 TODAY = date(2026, 12, 20)

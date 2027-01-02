@@ -1,3 +1,5 @@
+# Experiment 44: Simulate IoT Secure Telemetry with HMAC
+
 import hmac, hashlib, json
 
 KEYS = {"DEV-1001": b"k1-device-secret"}

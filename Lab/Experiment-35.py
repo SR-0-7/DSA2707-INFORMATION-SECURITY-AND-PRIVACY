@@ -1,3 +1,5 @@
+# Experiment 35: Apply Data Minimization
+
 PURPOSE_FIELDS = {
     "newsletter": {"email"},
     "delivery":   {"name", "address", "phone"},

@@ -1,3 +1,5 @@
+# Experiment 27: Demonstrate Secure Input Validation
+
 import html, re
 
 def valid_username(v): return re.fullmatch(r"[A-Za-z0-9_]{3,16}", v) is not None

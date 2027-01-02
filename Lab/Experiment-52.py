@@ -1,3 +1,5 @@
+# Experiment 52: Generate a Security Compliance Scorecard
+
 POINTS = {"Implemented": 1.0, "Partial": 0.5, "Missing": 0.0}
 
 controls = {

@@ -1,3 +1,5 @@
+# Experiment 50: Apply Least-Privilege Permission Review
+
 HIGH_RISK = {"admin_panel", "delete_db", "manage_users"}
 
 granted = {

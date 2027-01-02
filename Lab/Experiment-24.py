@@ -1,3 +1,5 @@
+# Experiment 24: Build a Simple Intrusion Detection Rule
+
 from collections import defaultdict
 
 events = [(t, "198.51.100.7", 20 + t, "") for t in range(1, 9)]        # scanner
